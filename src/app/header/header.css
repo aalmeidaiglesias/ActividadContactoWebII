@@ -1,0 +1,39 @@
+.navbar{
+
+background:#2a1e49 !important;
+
+}
+
+.navbar-brand{
+
+font-size:28px;
+
+font-weight:bold;
+
+letter-spacing:1px;
+
+}
+
+.nav-link{
+
+font-size:18px;
+
+margin-left:15px;
+
+transition:.3s;
+
+}
+
+.nav-link:hover{
+
+color:#ffc107 !important;
+
+transform:translateY(-2px);
+
+}
+
+.navbar-brand i{
+
+margin-right:8px;
+
+}

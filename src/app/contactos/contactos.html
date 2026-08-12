@@ -1,0 +1,135 @@
+<div class="contenedor">
+
+  <div class="encabezado">
+
+    <span class="etiqueta">
+      CONTÁCTANOS
+    </span>
+
+    <h1>
+      Estamos aquí para ayudarte
+    </h1>
+
+    <p>
+      Si tienes alguna pregunta, comentario o necesitas información,
+      puedes comunicarte con nosotros mediante el siguiente formulario.
+    </p>
+
+  </div>
+
+
+  <div class="contenido">
+
+    <div class="informacion">
+
+      <h2>Información de contacto</h2>
+
+      <div class="contacto">
+
+        <div class="icono">
+          📍
+        </div>
+
+        <div>
+          <h3>Ubicación</h3>
+          <p>Ambato, Ecuador</p>
+        </div>
+
+      </div>
+
+
+      <div class="contacto">
+
+        <div class="icono">
+          📞
+        </div>
+
+        <div>
+          <h3>Teléfono</h3>
+          <p>+593 957895652</p>
+        </div>
+
+      </div>
+
+
+      <div class="contacto">
+
+        <div class="icono">
+          ✉️
+        </div>
+
+        <div>
+          <h3>Correo</h3>
+          <p>tiendaTecnologia24@empresa.com</p>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="formulario">
+
+      <h2>Envíanos un mensaje</h2>
+
+      <div class="campo">
+
+        <label>Nombre</label>
+
+        <input
+          type="text"
+          [(ngModel)]="nombre"
+          placeholder="Ingrese su nombre">
+
+      </div>
+
+
+      <div class="campo">
+
+        <label>Correo electrónico</label>
+
+        <input
+          type="email"
+          [(ngModel)]="correo"
+          placeholder="Ingrese su correo">
+
+      </div>
+
+
+      <div class="campo">
+
+        <label>Asunto</label>
+
+        <input
+          type="text"
+          [(ngModel)]="asunto"
+          placeholder="Ingrese el asunto">
+
+      </div>
+
+
+      <div class="campo">
+
+        <label>Mensaje</label>
+
+        <textarea
+          [(ngModel)]="mensaje"
+          placeholder="Escriba su mensaje">
+        </textarea>
+
+      </div>
+
+
+      <button
+        class="btn-enviar"
+        (click)="enviarMensaje()">
+
+        Enviar mensaje
+
+      </button>
+
+    </div>
+
+  </div>
+
+</div>

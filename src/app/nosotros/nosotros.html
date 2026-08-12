@@ -1,0 +1,226 @@
+<div class="contenedor">
+
+  <section class="hero">
+
+    <div class="hero-texto">
+
+      <span class="etiqueta">
+        SOBRE NOSOTROS
+      </span>
+
+      <h1>
+        Conoce nuestra empresa
+      </h1>
+
+      <p>
+        Somos una empresa dedicada a ofrecer productos de calidad,
+        buscando brindar una excelente experiencia a nuestros clientes.
+      </p>
+
+      <button
+        class="btn-principal"
+         routerLink="/productos">
+        Ver nuestros productos
+      </button>
+
+    </div>
+
+    <div class="hero-imagen">
+      <div class="icono">
+        <img src="/images/tienda.jpg" alt="Logo de la tienda">
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section class="seccion">
+
+    <h2>¿Quiénes somos?</h2>
+
+    <p>
+      Somos un equipo comprometido con nuestros clientes y con la
+      calidad de los productos que ofrecemos. Nuestro objetivo es
+      proporcionar soluciones accesibles, confiables y fáciles de
+      adquirir.
+    </p>
+
+    <p>
+      Trabajamos constantemente para mejorar nuestros servicios y
+      ofrecer una experiencia sencilla, rápida y agradable.
+    </p>
+
+  </section>
+
+
+  <section class="tarjetas">
+
+    <div class="tarjeta">
+
+      <div class="tarjeta-icono">
+        🎯
+      </div>
+
+      <h3>Misión</h3>
+
+      <p>
+        Ofrecer productos de calidad y brindar una atención eficiente
+        para satisfacer las necesidades de nuestros clientes.
+      </p>
+
+    </div>
+
+
+    <div class="tarjeta">
+
+      <div class="tarjeta-icono">
+        👁️
+      </div>
+
+      <h3>Visión</h3>
+
+      <p>
+        Ser una empresa reconocida por la calidad de sus productos,
+        innovación y excelente servicio.
+      </p>
+
+    </div>
+
+
+    <div class="tarjeta">
+
+      <div class="tarjeta-icono">
+        ⭐
+      </div>
+
+      <h3>Valores</h3>
+
+      <p>
+        Responsabilidad, honestidad, compromiso, calidad y respeto
+        hacia nuestros clientes.
+      </p>
+
+    </div>
+
+  </section>
+  <section class="suscripcion">
+
+  <div class="suscripcion-texto">
+
+    <span class="etiqueta">
+      SUSCRÍBETE
+    </span>
+
+    <h2>
+      Recibe nuestras novedades
+    </h2>
+
+    <p>
+      Suscríbete para recibir información sobre nuevos productos,
+      promociones y novedades.
+    </p>
+
+  </div>
+
+
+  <form
+    [formGroup]="formularioSuscripcion"
+    (ngSubmit)="suscribirse()">
+
+    <div class="campo">
+
+      <label for="nombre">
+        Nombre
+      </label>
+
+      <input
+        id="nombre"
+        type="text"
+        formControlName="nombre"
+        placeholder="Ingrese su nombre">
+
+      <div
+        class="error"
+        *ngIf="nombre?.invalid && (nombre?.touched || enviado)">
+
+        <span *ngIf="nombre?.errors?.['required']">
+          El nombre es obligatorio.
+        </span>
+
+        <span *ngIf="nombre?.errors?.['minlength']">
+          El nombre debe tener al menos 3 caracteres.
+        </span>
+
+      </div>
+
+    </div>
+
+
+    <div class="campo">
+
+      <label for="correo">
+        Correo electrónico
+      </label>
+
+      <input
+        id="correo"
+        type="email"
+        formControlName="correo"
+        placeholder="ejemplo@gmail.com">
+
+      <div
+        class="error"
+        *ngIf="correo?.invalid && (correo?.touched || enviado)">
+
+        <span *ngIf="correo?.errors?.['required']">
+          El correo es obligatorio.
+        </span>
+
+        <span *ngIf="correo?.errors?.['email']">
+          Ingresa un correo electrónico válido.
+        </span>
+
+      </div>
+
+    </div>
+
+
+    <div class="terminos">
+
+      <label>
+
+        <input
+          type="checkbox"
+          formControlName="terminos">
+
+        <span>
+          Acepto recibir información y novedades.
+        </span>
+
+      </label>
+
+      <div
+        class="error"
+        *ngIf="terminos?.invalid && (terminos?.touched || enviado)">
+
+        Debes aceptar los términos para suscribirte.
+
+      </div>
+
+    </div>
+
+
+    <button
+      type="submit"
+      class="btn-suscribirse">
+
+      Suscribirme
+
+    </button>
+
+  </form>
+
+</section>
+
+</div>

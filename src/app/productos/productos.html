@@ -1,0 +1,34 @@
+<h2 class="etiqueta">Nuestros Productos</h2>
+
+<div class="productos-container">
+
+    @for (producto of productos; track producto.id) {
+
+    <div class="producto-card">
+
+        <div class="imagen-container">
+            <img [src]="producto.imagen" [alt]="producto.nombre" />
+        </div>
+
+        <h3>{{ producto.nombre }}</h3>
+
+        <p>
+            <strong>Precio:</strong>
+            ${{ producto.precio }}
+        </p>
+
+        <p>
+            <strong>Categoría:</strong>
+            {{ producto.categoria }}
+        </p>
+
+        <p>
+            <strong>Descripción:</strong>
+            {{ producto.descripcion }}
+        </p>
+
+    </div>
+
+    }
+
+</div>

@@ -1,0 +1,149 @@
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="overlay">
+
+        <div class="container text-center">
+
+            <h1>Tienda tecnológia</h1>
+
+            <p>
+
+                Tecnología al mejor precio para que te conectes con la Tecnología.
+
+            </p>
+
+            <a
+                routerLink="/productos"
+                class="btn btn-warning btn-lg">
+
+                Ver Productos
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VENTAJAS -->
+
+<section class="container my-5">
+
+    <h2 class="text-center mb-5">
+
+        ¿Por qué elegirnos?
+
+    </h2>
+
+    <div class="row">
+
+        <div class="col-md-4">
+
+            <div class="card shadow p-4 text-center">
+
+                <i class="bi bi-truck icono"></i>
+
+                <h4>Envío Gratis</h4>
+
+                <p>
+
+                    Entregas rápidas a todo el país.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow p-4 text-center">
+
+                <i class="bi bi-credit-card icono"></i>
+
+                <h4>Pago Seguro</h4>
+
+                <p>
+
+                    Compra con total confianza.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow p-4 text-center">
+
+                <i class="bi bi-shield-check icono"></i>
+
+                <h4>Garantía</h4>
+
+                <p>
+
+                    Todos nuestros productos cuentan con garantía.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTOS DESTACADOS -->
+
+<section class="container mb-5">
+
+    <h2 class="text-center mb-4">
+
+        Productos Destacados
+
+    </h2>
+
+    <div class="row">
+
+        @for(producto of destacados; track producto.nombre){
+
+        <div class="col-md-4 mb-4">
+
+            <div class="card shadow producto">
+
+                <img
+                    [src]="producto.imagen"
+                    class="card-img-top">
+
+                <div class="card-body text-center">
+
+                    <h4>{{producto.nombre}}</h4>
+
+                    <h5 class="text-primary">
+
+                        {{producto.precio}}
+
+                    </h5>
+
+                    <button class="btn btn-primary">
+
+                        Comprar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        }
+
+    </div>
+
+</section>
